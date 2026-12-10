@@ -35,6 +35,6 @@ Matriz C:
 
 ## Documentación
 
-La documentación completa (UML, hilos y recorrido por clases) está en [`Documentacion/U1 - TST - Suma de matrices con hilos.md`](../Documentacion/U1%20-%20TST%20-%20Suma%20de%20matrices%20con%20hilos.md).
+La documentación completa (UML, hilos y recorrido por clases) está en [`docs/U1 - TST - Suma de matrices con hilos.md`](docs/U1%20-%20TST%20-%20Suma%20de%20matrices%20con%20hilos.md).
 
 Se puede probar en el navegador en [alexddios.github.io/proyectos/suma-matrices](https://alexddios.github.io/proyectos/suma-matrices).
